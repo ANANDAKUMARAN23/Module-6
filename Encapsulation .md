@@ -23,7 +23,21 @@ To implement **Encapsulation** in Python by defining a class `Rectangle` with **
 ---
 
 ## 💻 Program
+class Rectangle:
+    def __init__(self, length: float = 5.0, breadth: float = 3.0) -> None:
+        self.__length = length
+        self.__breadth = breadth
+        self.display_dimensions()
 
+    def display_dimensions(self) -> None:
+        print(f"Length: {self.__length}")
+        print(f"Breadth: {self.__breadth}")
+
+
+if __name__ == "__main__":
+    rect = Rectangle(10, 4)
 ## Output
-
+Length: 10
+Breadth: 4
 ## Result
+Encapsulation is demonstrated using Python's double-underscore name mangling on __length and __breadth, which are initialized in __init__() and printed from inside Rectangle upon instantiation.
